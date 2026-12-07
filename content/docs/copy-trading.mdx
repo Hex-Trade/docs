@@ -3,7 +3,11 @@ title: Copy trading
 description: One master account, many followers — each with its own risk multiplier.
 ---
 
-Open [dash.hextrade.io/copy-trade-groups](https://dash.hextrade.io/copy-trade-groups). Trades on the **master** replicate to every **follower** in the group.
+<Warning>
+  New copy-trade groups cannot currently be created in the Dashboard. The setup steps below are for when creation reopens. An upgrade does not remove this pause.
+</Warning>
+
+Open [dash.hextrade.io/copy-trade-groups](https://dash.hextrade.io/copy-trade-groups). A fill on the **master** can trigger a separate order for each eligible **follower** in an active group. A submitted follower order is not a confirmed fill.
 
 Copy trading works on these five platforms. Cross-platform groups among them are supported. Other brokers can run algorithms and webhooks but cannot be master or follower.
 
@@ -22,15 +26,15 @@ Research guide: [How to copy futures trades across multiple accounts without a V
   <Card title="Named groups">
     Give each group a name and a description so you remember the strategy later.
   </Card>
-  <Card title="Instant copy">
-    Master fills replicate automatically. Deactivate a group to pause without deleting it.
+  <Card title="Automatic copy">
+    Master fills can trigger follower orders. Check follower execution status separately. Deactivate the group to pause future copies without deleting it.
   </Card>
   <Card title="Group stats">
     Success rate and P&L sit on the groups table next to master and follower count.
   </Card>
 </Cards>
 
-## Create a group
+## Create a group when setup reopens
 
 <Steps>
   <Step title="Add Group">
@@ -49,7 +53,7 @@ Research guide: [How to copy futures trades across multiple accounts without a V
     Match each follower’s capital and prop-firm rules. A high multiplier on a funded account can breach limits.
   </Step>
   <Step title="Save and activate">
-    Set status to **Active** to start copying.
+    After verifying the accounts and settings, switch the group to **Active** only when you intend subsequent master fills to trigger follower orders.
   </Step>
 </Steps>
 
@@ -71,7 +75,7 @@ The table lists master, follower count, status, success rate, and total P&L.
 | **View** | Master, followers, history, and stats |
 | **Activate / Deactivate** | Pause copying without deleting |
 | **Edit** | Name, description, master, followers, multiplier |
-| **Delete** | Removes the group. Followers stay connected. |
+| **Delete** | Stops future copies. Follower accounts stay connected and open positions are not closed. |
 
 <Tip>
   Run `0.5x` on the most sensitive funded account and `1.0x` on a personal account. Watch group performance in [Analytics](/analytics).
