@@ -1,7 +1,7 @@
 ---
 title: Tradovate webhook
 seoTitle: Tradovate Webhook JSON
-description: Tradovate webhook payload for HexTrade — platformType tradovate, accountId, TradingView setup, and dryRun.
+description: Tradovate webhook payload for HexTrade — platformType tradovate, accountId, TradingView setup, and safe payload review.
 keywords:
   - Tradovate webhook
   - TradingView webhook Tradovate
@@ -40,8 +40,8 @@ Tradovate does **not** accept a TradingView webhook URL in the native UI. HexTra
   <Step title="TradingView alert">
     Paste the URL. Message = the JSON above. Paid TradingView plan required.
   </Step>
-  <Step title="dryRun then one micro">
-    `"dryRun": true` first, then one MES/MNQ live fill.
+  <Step title="Preview the JSON without placing an order">
+    Review the JSON locally. The legacy webhook supports `"dryRun": true` for validation without placing an order. V2 does not support `dryRun`. If you need to send a test, verify every linked account is demo-only first. The dashboard test action can place a real order.
   </Step>
 </Steps>
 

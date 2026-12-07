@@ -7,6 +7,10 @@ description: Connect your TradingView Pine Script strategy to Hextrade via webho
 
 Use your own **TradingView Pine Script** strategy and let Hextrade automatically execute orders on your connected broker accounts. No code changes required on your broker side — just set the webhook URL and use the correct JSON format.
 
+<Note>
+  The examples below describe the legacy webhook. V2 does not support `dryRun`. Review the JSON locally or use only verified demo accounts. The dashboard test action can place a real order.
+</Note>
+
 <video autoPlay loop muted playsInline controls style={{ width: "100%", borderRadius: "0.5rem" }}>
   <source src="/videos/tradingview-webhooks.mp4" type="video/mp4" />
 </video>
@@ -140,7 +144,7 @@ You can add these optional fields to control logging, risk limits, session/day f
 | `strategyName` / `alertName` | string | Label for logs (e.g. strategy or alert name). |
 | `note` | string | Free-text note stored in logs only. |
 | `tags` | array or comma string | Tags for filtering logs (e.g. `["scalp","MNQ"]` or `"scalp,MNQ"`). |
-| `dryRun` | boolean | If `true`, validates and returns planned trade; no order sent. |
+| `dryRun` | boolean | Legacy only: if `true`, validates and returns the planned trade without an order. |
 | `maxQty` | number | Hard cap on quantity (e.g. `5` → never send more than 5). |
 | `cooldown` | number | Seconds to block another trade on the same account+symbol after a fill. |
 | **Session filters** | | |
@@ -168,7 +172,7 @@ You can add these optional fields to control logging, risk limits, session/day f
 `cooldown` and `maxTradesPerDay` use in-memory state; they reset when the process restarts.  
 `session` "RTH" = 09:30–16:00 in the given timezone; "ETH" = outside that window.  
 `callbackUrl` receives a POST with `success`, `trade`/`result`, `error` (on failure), `logId`, `strategyName`, `note`, `tags`, etc.  
-`dryRun: true` returns HTTP 200 with `dryRun: true` and the planned `tradeData`; no order is sent and cooldown/maxTradesPerDay are not updated.
+On the legacy webhook only, `dryRun: true` returns HTTP 200 with `dryRun: true` and the planned `tradeData`; no order is sent and cooldown/maxTradesPerDay are not updated.
 </Note>
 
 ### Example payload with optional parameters
