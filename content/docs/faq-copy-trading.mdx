@@ -5,7 +5,7 @@ description: Master and follower accounts, risk multipliers, supported platforms
 
 <AccordionGroup>
   <Accordion title="How does copy trading work?">
-    One **master** account’s fills are replicated to **follower** accounts in the same group. Open [dash.hextrade.io/copy-trade-groups](https://dash.hextrade.io/copy-trade-groups). Setup: [Copy trading](/copy-trading).
+    A **master** fill can trigger orders for eligible **followers** in an active group. Verify follower fills separately. Open [dash.hextrade.io/copy-trade-groups](https://dash.hextrade.io/copy-trade-groups). Setup: [Copy trading](/copy-trading).
   </Accordion>
   <Accordion title="Which platforms can be master or follower?">
     ProjectX, Tradovate, NinjaTrader, Rithmic, and Volumetrica. Mixed groups among those five are supported.
@@ -17,7 +17,7 @@ description: Master and follower accounts, risk multipliers, supported platforms
     No. Deleting a group stops future copies. Existing follower positions are unchanged. Deactivate a group if you only want to pause copying.
   </Accordion>
   <Accordion title="Why can’t I create another group?">
-    Copy-trade group count can be capped by your [subscription](/subscriptions). Upgrade if the dashboard reports a group limit.
+    New copy-trade group creation is paused in the Dashboard. Upgrading does not remove this pause. Group limits may still depend on your [subscription](/subscriptions) when creation reopens.
   </Accordion>
   <Accordion title="Can I copy from Tradovate to TradeLocker or MT5?">
     Not through copy-trade groups. Those platforms run algorithms and webhooks but are not copy master/follower.
