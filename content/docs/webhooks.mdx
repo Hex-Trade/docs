@@ -12,7 +12,11 @@ keywords:
 
 TradingView webhook automation lets you keep researching in TradingView while Hextrade places the order. Send a Pine Script strategy alert to your private webhook URL; Hextrade executes on the broker account named in the payload.
 
-Related: [TradingView FAQ](/faq-tradingview) · [webhook product page](https://hextrade.io/tradingview-webhook-automation) · [Pine JSON template research](https://hextrade.io/blog/pine-script-webhook-json-templates-futures) · [error-by-error troubleshooting](https://hextrade.io/blog/tradingview-webhook-not-working-errors)
+<Note>
+  The fields and examples below describe the legacy webhook. V2 does not support `dryRun`. Do not send a V2 test to a live account: a webhook or the dashboard’s test-order action can place a real order. Review the JSON locally, or use a webhook linked only to verified demo accounts.
+</Note>
+
+Related: [TradingView FAQ](/faq-tradingview) · [webhook product page](https://hextrade.io/tradingview-webhook-automation) · [Pine JSON examples](/pine-script-alerts#placeholders-that-work) · [webhook troubleshooting](/webhook-troubleshooting)
 
 ## Webhook platforms
 
@@ -58,7 +62,7 @@ Paste this into the TradingView alert message:
 | --- | --- |
 | `strategyName` / `alertName` | Label in logs |
 | `note` / `tags` | Notes and filters |
-| `dryRun` | Validate only — no order |
+| `dryRun` | Legacy only: validate without placing an order |
 | `maxQty` | Hard cap on size |
 | `cooldown` | Seconds before another fill on the same account + symbol |
 | `session` / `sessionTimezone` | `RTH` = 09:30–16:00, `ETH` = outside that window |
@@ -69,7 +73,7 @@ Paste this into the TradingView alert message:
 | `comment` / `timeInForce` / `slippage` | Passed to the broker when supported |
 | `callbackUrl` | POST after success or failure |
 
-`cooldown` and `maxTradesPerDay` are in-memory. `dryRun: true` returns HTTP 200 with the planned trade and does not update those counters.
+`cooldown` and `maxTradesPerDay` are in-memory. On the legacy webhook only, `dryRun: true` returns HTTP 200 with the planned trade and does not update those counters.
 
 ## Set it up in TradingView
 

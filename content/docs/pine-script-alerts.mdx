@@ -41,7 +41,9 @@ Official reference: [How to configure webhook alerts](https://www.tradingview.co
 
 ## Test without an order
 
-Add `"dryRun": true` to the payload. HexTrade returns the planned trade and does not send an order.
+**Legacy webhook only:** Add `"dryRun": true` to return the planned trade without placing an order.
+
+**V2 webhook:** Do not use `dryRun` as a safety switch. Review the JSON locally, or test only when the webhook is linked exclusively to verified demo accounts. The dashboard’s test-order action can place a real order; it is not a preview.
 
 ## Next
 
