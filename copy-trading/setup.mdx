@@ -5,7 +5,11 @@ description: Manage multiple accounts simultaneously with different risk profile
 ---
 
 
-Copy trading on Hextrade lets you efficiently manage **multiple accounts with different risk profiles** from a single dashboard. One account acts as the **master** — any trade it makes is automatically replicated across all **follower** accounts in the group.
+<Warning>
+New copy-trade groups cannot currently be created in the Dashboard. The setup steps below are for when creation reopens. An upgrade does not remove this pause.
+</Warning>
+
+In an active copy group, a fill on the **master** can trigger separate orders for eligible **followers**. Check their execution status separately.
 
 Visit [**dash.hextrade.io/copy-trade-groups**](https://dash.hextrade.io/copy-trade-groups) to get started.
 
@@ -25,16 +29,16 @@ Set a **risk multiplier** per group based on the master account's position size.
 Add detailed **descriptions** to each group — document the origin, logic, or strategy behind the account grouping.
 </Card>
 <Card title="️ Custom Grouping" icon="folder">
-Create as many groups as your plan allows, each with a **unique name** and distinct risk profile.
+When creation reopens, plan limits apply. Each group can have a **unique name** and distinct risk profile.
 </Card>
 <Card title=" Automatic Execution" icon="bolt">
-Trades placed on the master are **instantly replicated** to all active followers — no manual intervention required.
+Master fills can trigger follower orders automatically. Order acceptance and fills are not guaranteed.
 </Card>
 </Columns>
 
 ---
 
-## ️ Creating a Copy Trade Group
+## Creating a Copy Trade Group When Setup Reopens
 
 <Steps>
 <Step title="Go to Copy Trade Groups">
@@ -63,7 +67,7 @@ Always tailor the multiplier to each account's available capital and prop firm r
 </Warning>
 </Step>
 <Step title="Save and activate">
-Click **Save**. Set the group status to **Active** to begin copying trades immediately.
+Click **Save**. Switch to **Active** only when you intend subsequent master fills to trigger follower orders.
 </Step>
 </Steps>
 
@@ -80,7 +84,7 @@ Once a group is created, you can:
 | **View** | Open a group to see the master, followers, trade history, and stats. |
 | **Activate / Deactivate** | Toggle the group on or off. Deactivated groups stop copying trades. |
 | **Edit** | Change the name, description, master, followers, or risk multiplier. |
-| **Delete** | Remove the group entirely (with confirmation). Followers are not affected. |
+| **Delete** | Stop future copies. Follower accounts stay connected and existing positions remain open. |
 
 ---
 
