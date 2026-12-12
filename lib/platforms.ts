@@ -1,5 +1,6 @@
 export type Platform = {
   name: string;
+  copyName?: string;
   file: string;
   type: string;
   algorithms: string;
@@ -9,7 +10,7 @@ export type Platform = {
 };
 
 export const platforms: Platform[] = [
-  { name: "ProjectX", file: "projectx.png", type: "Prop firm / Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "projectx" },
+  { name: "ProjectX", copyName: "Topstep (ProjectX)", file: "projectx.png", type: "Prop firm / Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "projectx" },
   { name: "Tradovate", file: "tradovate.png", type: "Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "tradovate" },
   { name: "NinjaTrader", file: "ninjatrader.png", type: "Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "ninjatrader" },
   { name: "Rithmic", file: "rithmic.png", type: "Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "rithmic" },

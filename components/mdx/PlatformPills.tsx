@@ -9,7 +9,13 @@ function parseSlugs(slugs: string | readonly string[] | undefined) {
   return [...slugs];
 }
 
-export function PlatformPills({ slugs }: { slugs: string | readonly string[] }) {
+export function PlatformPills({
+  slugs,
+  useCopyName = false,
+}: {
+  slugs: string | readonly string[];
+  useCopyName?: boolean;
+}) {
   const items = getPlatforms(parseSlugs(slugs));
   if (!items.length) return null;
 
@@ -21,7 +27,7 @@ export function PlatformPills({ slugs }: { slugs: string | readonly string[] }) 
           className="inline-flex items-center gap-2 rounded-lg border border-border bg-surface-2 px-2.5 py-1.5 text-sm font-medium text-text"
         >
           <PlatformIcon slug={platform.platformType} />
-          {platform.name}
+          {useCopyName ? platform.copyName ?? platform.name : platform.name}
         </span>
       ))}
     </div>
@@ -29,7 +35,7 @@ export function PlatformPills({ slugs }: { slugs: string | readonly string[] }) 
 }
 
 export function CopyTradePills() {
-  return <PlatformPills slugs={[...copyTradeSlugs]} />;
+  return <PlatformPills slugs={[...copyTradeSlugs]} useCopyName />;
 }
 
 export function WebhookPills() {
