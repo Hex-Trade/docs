@@ -14,15 +14,15 @@ export const platforms: Platform[] = [
   { name: "Tradovate", file: "tradovate.png", type: "Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "tradovate" },
   { name: "NinjaTrader", file: "ninjatrader.png", type: "Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "ninjatrader" },
   { name: "Rithmic", file: "rithmic.png", type: "Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "rithmic" },
-  { name: "TradeLocker", file: "tradelocker.png", type: "Multi-asset / Prop", algorithms: "Yes", webhooks: "Yes", copy: "—", platformType: "tradelocker" },
-  { name: "Plus500", file: "plus500.png", type: "CFDs / Multi-asset", algorithms: "Yes", webhooks: "Yes", copy: "—", platformType: "plus500" },
-  { name: "Oanda", file: "oanda.png", type: "Forex & CFDs", algorithms: "Forex only", webhooks: "Yes", copy: "—", platformType: "oanda" },
-  { name: "Hyperliquid", file: "hyperliquid.png", type: "Crypto perps", algorithms: "Yes", webhooks: "Yes", copy: "—", platformType: "hyperliquid" },
-  { name: "CQG", file: "cqg.png", type: "Futures & Derivatives", algorithms: "Yes", webhooks: "—", copy: "—", platformType: "cqg" },
-  { name: "MatchTrader", file: "matchtrader.png", type: "Prop / Forex & CFDs", algorithms: "Yes", webhooks: "Yes", copy: "—", platformType: "matchtrader" },
+  { name: "TradeLocker", file: "tradelocker.png", type: "Multi-asset / Prop", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "tradelocker" },
+  { name: "Plus500", file: "plus500.png", type: "CFDs / Multi-asset", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "plus500" },
+  { name: "Oanda", file: "oanda.png", type: "Forex & CFDs", algorithms: "Forex only", webhooks: "Yes", copy: "Yes", platformType: "oanda" },
+  { name: "Hyperliquid", file: "hyperliquid.png", type: "Crypto perps", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "hyperliquid" },
+  { name: "CQG", file: "cqg.png", type: "Futures & Derivatives", algorithms: "Yes", webhooks: "—", copy: "Yes", platformType: "cqg" },
+  { name: "MatchTrader", file: "matchtrader.png", type: "Prop / Forex & CFDs", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "matchtrader" },
   { name: "Volumetrica", file: "volumetrica.png", type: "Futures / Order-flow", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "volumetrica" },
-  { name: "cTrader", file: "ctrader.png", type: "Forex & CFDs", algorithms: "Yes", webhooks: "—", copy: "—", platformType: "ctrader" },
-  { name: "MetaTrader 5", file: "metatrader5.png", type: "Multi-asset", algorithms: "Yes", webhooks: "Yes", copy: "—", platformType: "mt5" },
+  { name: "cTrader", file: "ctrader.png", type: "Forex & CFDs", algorithms: "Yes", webhooks: "—", copy: "Yes", platformType: "ctrader" },
+  { name: "MetaTrader 5", file: "metatrader5.png", type: "Multi-asset", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "mt5" },
 ];
 
 export const webhookPlatformOrder = [
@@ -39,7 +39,7 @@ export const webhookPlatformOrder = [
   "plus500",
 ] as const;
 
-export const copyTradeSlugs = ["topstep", "tradovate", "ninjatrader", "rithmic", "volumetrica"] as const;
+export const copyTradeSlugs = platforms.map((platform) => platform.platformType);
 
 /**
  * Legacy platformType values still accepted from stored configs and webhooks.
