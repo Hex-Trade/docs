@@ -51,7 +51,7 @@ export function AllPlatformPills() {
 }
 
 export function FuturesPills() {
-  return <PlatformPills slugs={["projectx", "tradovate", "ninjatrader", "rithmic", "volumetrica", "cqg"]} />;
+  return <PlatformPills slugs={["topstep", "tradovate", "ninjatrader", "rithmic", "volumetrica", "cqg"]} />;
 }
 
 export function CfdPills() {

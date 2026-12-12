@@ -36,6 +36,8 @@ const nextConfig: NextConfig = {
   outputFileTracingRoot: process.cwd(),
   async redirects() {
     return [
+      { source: "/projectx", destination: "/topstep", permanent: true },
+      { source: "/api/markdown/projectx", destination: "/api/markdown/topstep", permanent: true },
       { source: "/getting-started", destination: "/quick-start", permanent: true },
       { source: "/get-started/:path*", destination: "/quick-start", permanent: true },
       { source: "/supported-brokers", destination: "/brokers", permanent: true },

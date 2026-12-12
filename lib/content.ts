@@ -3,6 +3,7 @@ import path from "node:path";
 import matter from "gray-matter";
 import { extractHeadings, type Heading } from "./headings";
 import { findGroupTitleForSlug, getPageBySlug } from "./nav";
+import { canonicalizePlatformType } from "./platforms";
 import type { SearchItem } from "@/components/Search";
 
 const CONTENT_DIR = path.join(process.cwd(), "content", "docs");
@@ -29,12 +30,13 @@ export function getDocSlugs() {
 }
 
 export function getDoc(slug: string): Doc {
-  const filePath = path.join(CONTENT_DIR, `${slug}.mdx`);
+  const resolved = canonicalizePlatformType(slug);
+  const filePath = path.join(CONTENT_DIR, `${resolved}.mdx`);
   const raw = fs.readFileSync(filePath, "utf8");
   const { data, content } = matter(raw);
 
   return {
-    slug,
+    slug: resolved,
     frontmatter: data as DocFrontmatter,
     content,
     headings: extractHeadings(content),

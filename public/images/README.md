@@ -13,7 +13,7 @@ Broker logos live in `platforms/` and match the dashboard account icons (`Dashbo
 
 | File | Platform |
 | ---- | -------- |
-| `platforms/projectx.png` | ProjectX |
+| `platforms/topstep.png` | Topstep |
 | `platforms/tradovate.png` | Tradovate |
 | `platforms/ninjatrader.png` | NinjaTrader |
 | `platforms/rithmic.png` | Rithmic |

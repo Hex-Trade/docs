@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ]);
     const p2 = new Set([
       "/tradovate",
-      "/projectx",
+      "/topstep",
       "/ninjatrader",
       "/rithmic",
       "/tradelocker",
