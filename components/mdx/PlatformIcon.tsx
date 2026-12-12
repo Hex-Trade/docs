@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { getPlatform } from "@/lib/platforms";
 
 export function PlatformIcon({
@@ -11,7 +12,7 @@ export function PlatformIcon({
   if (!platform) return null;
 
   return (
-    <img
+    <Image
       src={`/images/platforms/${platform.file}`}
       alt={platform.name}
       title={platform.name}
