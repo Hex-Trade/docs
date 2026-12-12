@@ -1,4 +1,5 @@
 import type { ImgHTMLAttributes } from "react";
+import Image from "next/image";
 import { Accordion, AccordionGroup } from "./Accordion";
 import { Note, Tip, Warning } from "./Callout";
 import { Card, Cards } from "./Card";
@@ -28,7 +29,23 @@ import { BrokerDiscordTable, CfdPropDiscordTable, FuturesPropDiscordTable } from
 
 function MdxImage(props: ImgHTMLAttributes<HTMLImageElement>) {
   const cutout = props.src === "/hex-logo.png" || String(props.className ?? "").includes("logo-cutout");
-  return <img {...props} className={cutout ? "logo-cutout" : props.className} />;
+  const { src, width, height } = props;
+
+  if (typeof src !== "string" || src.startsWith("http") || src.startsWith("//")) {
+    return <img {...props} className={cutout ? "logo-cutout" : props.className} />;
+  }
+
+  return (
+    <Image
+      src={src}
+      alt={props.alt ?? ""}
+      width={typeof width === "number" ? width : 1200}
+      height={typeof height === "number" ? height : 800}
+      className={cutout ? "logo-cutout" : props.className}
+      style={props.style}
+      draggable={props.draggable}
+    />
+  );
 }
 
 export const mdxComponents = {
