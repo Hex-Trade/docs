@@ -14,10 +14,10 @@ export function TopBar({ items, discordOnline }: { items: SearchItem[]; discordO
           <Search items={items} variant="bar" />
         </div>
         <div className="ml-auto flex items-center gap-3 text-sm">
-          <a href="https://dash.hextrade.io" className="hidden text-muted transition hover:text-text sm:inline">
+          <a href="https://app.hextrade.io" className="hidden text-muted transition hover:text-text sm:inline">
             Dashboard
           </a>
-          <a href="https://dash.hextrade.io/signup" className="hidden text-muted transition hover:text-text sm:inline">
+          <a href="https://app.hextrade.io/signup" className="hidden text-muted transition hover:text-text sm:inline">
             Register Free
           </a>
           <DiscordWidget initialOnline={discordOnline} />

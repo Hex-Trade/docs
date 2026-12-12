@@ -183,11 +183,11 @@ export function Sidebar({
       <div className="space-y-2 border-t border-border p-4">
         <DiscordWidget initialOnline={discordOnline} />
         <div className="flex items-center gap-2 px-1 text-[13px]">
-          <a href="https://dash.hextrade.io" className="text-muted transition hover:text-text">
+          <a href="https://app.hextrade.io" className="text-muted transition hover:text-text">
             Dashboard
           </a>
           <span className="text-border-strong">·</span>
-          <a href="https://dash.hextrade.io/signup" className="text-muted transition hover:text-text">
+          <a href="https://app.hextrade.io/signup" className="text-muted transition hover:text-text">
             Register
           </a>
           <div className="ml-auto">
