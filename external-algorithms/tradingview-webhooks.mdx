@@ -121,7 +121,7 @@ Every webhook payload **must** include:
 
 | Field | Description |
 |-------|-------------|
-| `platformType` | The broker — `topstep`, `tradovate`, `ninjatrader`, `rithmic`, `tradelocker`, `mt5`, etc. Legacy `projectx` is still accepted. |
+| `platformType` | The broker — `topstep`, `tradovate`, `ninjatrader`, `rithmic`, `tradelocker`, `mt5`, etc. |
 | `accountId` | Your account ID from the [Accounts page](https://dash.hextrade.io/accounts). |
 | `symbol` or `ticker` | The instrument to trade. |
 | `quantity` | Number of contracts or shares. |
@@ -229,7 +229,7 @@ In TradingView, open the chart where your strategy is applied. Click **"Add Aler
 </Step>
 <Step title="Customize the JSON for your instrument">
 Adjust the following fields:
-- `"platformType"` — Set to your broker (e.g. `"topstep"`, `"tradovate"`, `"rithmic"`). Legacy `"projectx"` is still accepted.
+- `"platformType"` — Set to your broker (e.g. `"topstep"`, `"tradovate"`, `"rithmic"`).
 - `"accountId"` — Your account ID.
 - `"ticker"` — Your instrument (e.g. `"NQ"`, `"ES"`, `"AAPL"`).
 - `"tp"` and `"sl"` — Take profit and stop loss in ticks (optional).
@@ -304,7 +304,7 @@ Test with a **small quantity** (e.g. 1 micro contract) first to confirm the webh
 | Issue | Solution |
 |-------|----------|
 | Webhook fires but no order placed | Check `accountId` — must match exactly from the Accounts page. |
-| `platformType` error | Use lowercase: `topstep`, `tradovate`, `ninjatrader`, `rithmic`, `tradelocker`, `mt5`. Legacy `projectx` is still accepted. |
+| `platformType` error | Use lowercase: `topstep`, `tradovate`, `ninjatrader`, `rithmic`, `tradelocker`, `mt5`. |
 | `tp`/`sl` not working | These are in **ticks**, not dollars. Verify tick size for your instrument. |
 | Alert not triggering | Ensure the TradingView alert is active and the strategy is on the chart. |
 | Order rejected by broker | Check account balance, position limits, and broker-side trading hours. |
