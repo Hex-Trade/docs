@@ -14,8 +14,8 @@
   "favicon": "/favicon.svg",
   "navbar": {
     "links": [
-      { "label": "Dashboard", "href": "https://dash.hextrade.io" },
-      { "label": "Register Free", "href": "https://dash.hextrade.io/signup" }
+      { "label": "Dashboard", "href": "https://app.hextrade.io" },
+      { "label": "Register Free", "href": "https://app.hextrade.io/signup" }
     ],
     "primary": {
       "type": "discord",
