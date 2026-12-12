@@ -1,7 +1,7 @@
 ---
 title: TradingView webhooks
 seoTitle: TradingView Webhook Automation
-description: Set up TradingView webhook automation with Hextrade. Send Pine Script alerts to a private webhook URL and execute on Tradovate, ProjectX, NinjaTrader, and more.
+description: Set up TradingView webhook automation with Hextrade. Send Pine Script alerts to a private webhook URL and execute on Tradovate, Topstep, NinjaTrader, and more.
 keywords:
   - TradingView webhook
   - TradingView webhook automation
@@ -16,7 +16,7 @@ Related: [TradingView FAQ](/faq-tradingview) · [webhook product page](https://h
 
 ## Webhook platforms
 
-Set `platformType` to the lowercase value.
+Set `platformType` to the lowercase value. Legacy `projectx` is still accepted as an alias for `topstep`.
 
 <WebhookPlatformTable />
 
@@ -31,7 +31,7 @@ Paste this into the TradingView alert message:
   "sentiment": "{{strategy.market_position}}",
   "quantity": "{{strategy.order.contracts}}",
   "price": "{{close}}",
-  "platformType": "projectx",
+  "platformType": "topstep",
   "accountId": "your_account_id",
   "tp": "100",
   "sl": "20"

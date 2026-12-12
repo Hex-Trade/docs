@@ -1,6 +1,6 @@
 ---
 title: Supported Brokers & Accounts
-description: Connect your trading accounts. Hextrade supports ProjectX, Tradovate, NinjaTrader, Rithmic, TradeLocker, Plus500, Oanda, Hyperliquid, and more.
+description: Connect your trading accounts. Hextrade supports Topstep, Tradovate, NinjaTrader, Rithmic, TradeLocker, Plus500, Oanda, Hyperliquid, and more.
 ---
 
 
@@ -18,7 +18,7 @@ Connect one or more accounts from **Add account** on the [Accounts](/accounts) p
 
 | Broker / platform | Type | Algorithms | Webhooks | Copy trade | Notes |
 | ----------------- | ---- | ---------- | -------- | ---------- | ----- |
-| <img src="/images/platforms/projectx.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **ProjectX** | Prop firm / Futures | Yes | Yes | Yes | Prop-firm futures. `platformType`: `projectx` |
+| <img src="/images/platforms/topstep.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **Topstep** | Prop firm / Futures | Yes | Yes | Yes | Prop-firm futures. `platformType`: `topstep` (legacy `projectx` still accepted) |
 | <img src="/images/platforms/tradovate.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **Tradovate** | Futures | Yes | Yes | Yes | Demo accounts can also be created from **Tools**. `tradovate` |
 | <img src="/images/platforms/ninjatrader.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **NinjaTrader** | Futures | Yes | Yes | Yes | Shares the Tradovate backend. `ninjatrader` |
 | <img src="/images/platforms/rithmic.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **Rithmic** | Futures | Yes | Yes | Yes | Low-latency futures. `rithmic` |
@@ -44,7 +44,7 @@ Connect one or more accounts from **Add account** on the [Accounts](/accounts) p
 - **See in one place** — Connected accounts appear on [Accounts](/accounts) with portfolio value, trades, and status.
 - **Trade** — Use the [Trade](/trading) page to place orders on the selected account (order types depend on the broker).
 - **Algorithms** — Run Hextrade algorithms on connected futures-capable accounts. Oanda is excluded from futures algorithms.
-- **Copy trade** — Use these 5 platforms as master or follower in [Copy Trading](/copy-trading/setup): Topstep (ProjectX), Tradovate, NinjaTrader, Rithmic, and Volumetrica.
+- **Copy trade** — Use these 5 platforms as master or follower in [Copy Trading](/copy-trading/setup): Topstep, Tradovate, NinjaTrader, Rithmic, and Volumetrica.
 - **Webhooks** — Drive orders from TradingView on webhook-enabled platforms. See [TradingView webhooks](/external-algorithms/tradingview-webhooks).
 
 ---
@@ -67,7 +67,7 @@ Account limits depend on your [subscription](/subscriptions). If you hit the lim
 
 ## Broker-specific details
 
-### ProjectX
+### Topstep
 
 Prop-firm futures. Connect with username, password, and server. Supports algorithms, TradingView webhooks, and copy trading.
 

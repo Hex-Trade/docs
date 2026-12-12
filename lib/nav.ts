@@ -87,7 +87,7 @@ export const nav: NavGroup[] = [
         pages: [
           { title: "Tradovate", href: "/tradovate", slug: "tradovate", icon: TrendingUp, image: "/images/platforms/tradovate.png" },
           { title: "NinjaTrader", href: "/ninjatrader", slug: "ninjatrader", icon: TrendingUp, image: "/images/platforms/ninjatrader.png" },
-          { title: "ProjectX", href: "/projectx", slug: "projectx", icon: Shield, image: "/images/platforms/projectx.png" },
+          { title: "Topstep", href: "/topstep", slug: "topstep", icon: Shield, image: "/images/platforms/topstep.png" },
           { title: "Rithmic", href: "/rithmic", slug: "rithmic", icon: Zap, image: "/images/platforms/rithmic.png" },
           { title: "Volumetrica", href: "/volumetrica", slug: "volumetrica", icon: BarChart3, image: "/images/platforms/volumetrica.png" },
           { title: "CQG", href: "/cqg", slug: "cqg", icon: Landmark, image: "/images/platforms/cqg.png" },

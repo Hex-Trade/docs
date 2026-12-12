@@ -10,7 +10,7 @@ export type Platform = {
 };
 
 export const platforms: Platform[] = [
-  { name: "ProjectX", copyName: "Topstep (ProjectX)", file: "projectx.png", type: "Prop firm / Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "projectx" },
+  { name: "Topstep", file: "topstep.png", type: "Prop firm / Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "topstep" },
   { name: "Tradovate", file: "tradovate.png", type: "Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "tradovate" },
   { name: "NinjaTrader", file: "ninjatrader.png", type: "Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "ninjatrader" },
   { name: "Rithmic", file: "rithmic.png", type: "Futures", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "rithmic" },
@@ -26,7 +26,7 @@ export const platforms: Platform[] = [
 ];
 
 export const webhookPlatformOrder = [
-  "projectx",
+  "topstep",
   "tradovate",
   "ninjatrader",
   "rithmic",
@@ -39,14 +39,27 @@ export const webhookPlatformOrder = [
   "plus500",
 ] as const;
 
-export const copyTradeSlugs = ["projectx", "tradovate", "ninjatrader", "rithmic", "volumetrica"] as const;
+export const copyTradeSlugs = ["topstep", "tradovate", "ninjatrader", "rithmic", "volumetrica"] as const;
+
+/**
+ * Legacy platformType values still accepted from stored configs and webhooks.
+ * Map them to the canonical slug so production connections keep working.
+ */
+export const platformTypeAliases: Record<string, string> = {
+  projectx: "topstep",
+};
+
+export function canonicalizePlatformType(slug: string) {
+  return platformTypeAliases[slug] ?? slug;
+}
 
 export const algorithmSlugs = platforms
   .filter((platform) => platform.algorithms === "Yes")
   .map((platform) => platform.platformType);
 
 export function getPlatform(slug: string) {
-  return platforms.find((platform) => platform.platformType === slug);
+  const canonical = canonicalizePlatformType(slug);
+  return platforms.find((platform) => platform.platformType === canonical);
 }
 
 export function getPlatforms(slugs: readonly string[] | undefined) {
