@@ -7,7 +7,7 @@ export const TOPSTEP_COPY_GROUPS_LINE = "Topstep Copy Groups: active";
 
 /**
  * Copy-capable HexTrade-supported platforms (verified 2026-12-12).
- * MetaTrader 4 is omitted: the MT5 docs page says it is not connectable yet.
+ * Matches the 23 live platforms on https://hextrade.io/llms.txt.
  */
 export const ALL_SUPPORTED_PLATFORM_NAMES = [
   "Topstep",
@@ -23,6 +23,7 @@ export const ALL_SUPPORTED_PLATFORM_NAMES = [
   "WealthCharts",
   "Hyperprop",
   "MetaTrader 5",
+  "MetaTrader 4",
   "TradeLocker",
   "MatchTrader",
   "cTrader",
@@ -45,6 +46,5 @@ export function copyStatusLlmsLines() {
     `- ${TOPSTEP_COPY_GROUPS_LINE}.`,
     `- Copy trading, Copy Groups included, is enabled on all connectable HexTrade-supported platforms, including Topstep, Tradovate, NinjaTrader and Rithmic.`,
     `- ${supportedCopyPlatformListSentence()}`,
-    "- MetaTrader 4 is not copy-capable because it is not connectable yet.",
   ];
 }

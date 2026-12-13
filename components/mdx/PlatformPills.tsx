@@ -55,7 +55,7 @@ export function FuturesPills() {
 }
 
 export function CfdPills() {
-  return <PlatformPills slugs={["tradelocker", "matchtrader", "plus500", "mt5", "ctrader"]} />;
+  return <PlatformPills slugs={["tradelocker", "matchtrader", "plus500", "mt5", "mt4", "ctrader"]} />;
 }
 
 export function HyperliquidPills() {

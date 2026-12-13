@@ -23,6 +23,8 @@ export const platforms: Platform[] = [
   { name: "Volumetrica", file: "volumetrica.png", type: "Futures / Order-flow", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "volumetrica" },
   { name: "cTrader", file: "ctrader.png", type: "Forex & CFDs", algorithms: "Yes", webhooks: "—", copy: "Yes", platformType: "ctrader" },
   { name: "MetaTrader 5", file: "metatrader5.png", type: "Multi-asset", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "mt5" },
+  // No dedicated MT4 asset exists; metatrader4.png reuses the MT5 logo.
+  { name: "MetaTrader 4", file: "metatrader4.png", type: "Multi-asset", algorithms: "Yes", webhooks: "Yes", copy: "Yes", platformType: "mt4" },
 ];
 
 export const webhookPlatformOrder = [
@@ -34,6 +36,7 @@ export const webhookPlatformOrder = [
   "matchtrader",
   "volumetrica",
   "mt5",
+  "mt4",
   "oanda",
   "hyperliquid",
   "plus500",
