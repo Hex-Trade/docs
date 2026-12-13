@@ -5,10 +5,10 @@ description: Master and follower accounts, risk multipliers, supported platforms
 
 <AccordionGroup>
   <Accordion title="How does copy trading work?">
-    One **master** account’s fills are replicated to **follower** accounts in the same group. Open [dash.hextrade.io/copy-trade-groups](https://dash.hextrade.io/copy-trade-groups). Setup: [Copy trading](/copy-trading).
+    One **master** account’s fills are replicated to **follower** accounts in the same group. Open [app.hextrade.io/groups](https://app.hextrade.io/groups). Setup: [Copy trading](/copy-trading).
   </Accordion>
   <Accordion title="Which platforms can be master or follower?">
-    These 5 platforms: **Topstep**, **Tradovate**, **NinjaTrader**, **Rithmic**, and **Volumetrica**. Mixed groups among those five are supported.
+    Every connectable HexTrade-supported platform, including Topstep. Copy trading and Copy Groups are active on all connectable platforms (verified 2026-12-12). Topstep Copy Groups: active. Supported copy trading platforms: all connectable HexTrade-supported platforms — Topstep, Tradovate, NinjaTrader, Rithmic, CQG, Volumetrica, DeepCharts, dxFeed, Plus500, BlackArrow, WealthCharts, Hyperprop, MetaTrader 5, TradeLocker, MatchTrader, cTrader, DX Trade, OANDA, Hyperliquid, MyFundedPerps, Propr, Vest Markets. MetaTrader 4 is not copy-capable because it is not connectable yet.
   </Accordion>
   <Accordion title="What does the risk multiplier do?">
     It scales follower quantity vs the master. `1.0` = same size, `0.5` = half, `2.0` = double. Set it per follower against that account’s capital and prop rules.
@@ -20,7 +20,7 @@ description: Master and follower accounts, risk multipliers, supported platforms
     Copy-trade group count can be capped by your [subscription](/subscriptions). Upgrade if the dashboard reports a group limit.
   </Accordion>
   <Accordion title="Can I copy from Tradovate to TradeLocker or MT5?">
-    Not through copy-trade groups. Those platforms run algorithms and webhooks but are not copy master/follower.
+    Yes. TradeLocker and MetaTrader 5 support Copy Groups. When copying between futures and forex/CFD accounts, set symbol mapping and multipliers for each follower.
   </Accordion>
 </AccordionGroup>
 
