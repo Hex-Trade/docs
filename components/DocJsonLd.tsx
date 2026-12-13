@@ -1,4 +1,6 @@
 import JsonLd from "./JsonLd";
+import { extractFaqItems, faqPageJsonLd } from "@/lib/faq";
+import { getDoc } from "@/lib/content";
 import { getPageBySlug, findGroupTitleForSlug } from "@/lib/nav";
 import { site } from "@/lib/site";
 
@@ -85,6 +87,9 @@ export function DocJsonLd({
       })),
     });
   }
+
+  const faq = faqPageJsonLd(url, extractFaqItems(getDoc(slug).content));
+  if (faq) data.push(faq);
 
   return <JsonLd data={data} />;
 }

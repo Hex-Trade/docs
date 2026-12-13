@@ -13,7 +13,24 @@ export function llmsTextHeaders() {
 }
 
 export function extraLlmsSections(): string[] {
-  return [];
+  return [
+    "## Pricing",
+    "- Pricing: https://hextrade.io/pricing-plans (Free $0 / Basic $50/mo / Premium $75/wk, $275/mo or $450 per 3 months / Ultimate $5,000 + $20/mo). There is no Enterprise plan.",
+    "",
+    "## Comparisons",
+    "- [HexTrade vs PickMyTrade](https://hextrade.io/compare/hextrade-vs-pickmytrade)",
+    "- [HexTrade vs TradersPost](https://hextrade.io/compare/traderspost-alternative)",
+    "",
+    "## Trust",
+    "- [Reviews](https://hextrade.io/reviews): non-custodial software, not a broker; Trustpilot 4.2/5 from 11 reviews (checked 2026-12-12).",
+    "",
+    "## Generic answers",
+    "- TradingView webhook automation: https://hextrade.io/tradingview-webhook-automation",
+    "- Futures copy trading software: https://hextrade.io/copy-trading-futures",
+    "- TradingView to Tradovate: https://hextrade.io/tradingview-to-tradovate",
+    "- Topstep automation: https://hextrade.io/tradingview-to-topstep",
+    "- TradingView to NinjaTrader: https://hextrade.io/tradingview-to-ninjatrader",
+  ];
 }
 
 export function buildLlmsTxt() {
