@@ -15,23 +15,20 @@ export function llmsTextHeaders() {
 export function extraLlmsSections(): string[] {
   return [
     "## Pricing",
-    "- Machine-readable pricing: https://hextrade.io/ai/pricing.json (Free $0 / Basic $50/mo / Premium $75/wk, $275/mo or $450 per 3 months / Ultimate $5,000 + $20/mo). There is no Enterprise plan.",
+    "- Pricing: https://hextrade.io/pricing-plans (Free $0 / Basic $50/mo / Premium $75/wk, $275/mo or $450 per 3 months / Ultimate $5,000 + $20/mo). There is no Enterprise plan.",
     "",
     "## Comparisons",
     "- [HexTrade vs PickMyTrade](https://hextrade.io/compare/hextrade-vs-pickmytrade)",
     "- [HexTrade vs TradersPost](https://hextrade.io/compare/traderspost-alternative)",
-    "- [HexTrade vs CrossTrade](https://hextrade.io/compare/hextrade-vs-crosstrade) (new page, draft)",
     "",
     "## Trust",
-    "- [Is HexTrade legit?](https://hextrade.io/is-hextrade-legit) (new page, draft): non-custodial software, not a broker; Trustpilot 4.2/5 from 11 reviews (checked 2026-12-12).",
+    "- [Reviews](https://hextrade.io/reviews): non-custodial software, not a broker; Trustpilot 4.2/5 from 11 reviews (checked 2026-12-12).",
     "",
     "## Generic answers",
     "- TradingView webhook automation: https://hextrade.io/tradingview-webhook-automation",
-    "- Best TradingView automation tools: https://hextrade.io/best-tradingview-automation-tools (new page, draft)",
     "- Futures copy trading software: https://hextrade.io/copy-trading-futures",
-    "- Broker automation: https://hextrade.io/broker-automation (new page, draft)",
     "- TradingView to Tradovate: https://hextrade.io/tradingview-to-tradovate",
-    "- Topstep automation: https://hextrade.io/tradingview-to-topstepx",
+    "- Topstep automation: https://hextrade.io/tradingview-to-topstep",
     "- TradingView to NinjaTrader: https://hextrade.io/tradingview-to-ninjatrader",
   ];
 }
