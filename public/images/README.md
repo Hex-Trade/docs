@@ -26,6 +26,7 @@ Broker logos live in `platforms/` and match the dashboard account icons (`Dashbo
 | `platforms/volumetrica.png` | Volumetrica |
 | `platforms/ctrader.png` | cTrader |
 | `platforms/metatrader5.png` | MetaTrader 5 |
+| `platforms/metatrader4.png` | MetaTrader 4 (reuses the MT5 logo; no dedicated MT4 asset exists) |
 
 Instrument icons live in `instruments/`:
 

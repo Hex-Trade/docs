@@ -30,10 +30,11 @@ Connect one or more accounts from **Add account** on the [Accounts](/accounts) p
 | <img src="/images/platforms/matchtrader.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **MatchTrader** | Prop firm / Forex & CFDs | Yes | Yes | — | `matchtrader` |
 | <img src="/images/platforms/volumetrica.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **Volumetrica** | Futures / Order-flow | Yes | Yes | Yes | `volumetrica` |
 | <img src="/images/platforms/ctrader.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **cTrader** | Forex & CFDs | Yes | — | — | Beta. `ctrader` |
-| <img src="/images/platforms/metatrader5.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **MetaTrader 5** | Multi-asset | Yes | Yes | — | `mt5` |
+| <img src="/images/platforms/metatrader5.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **MetaTrader 5** | Multi-asset | Yes | Yes | Yes | `mt5` |
+| <img src="/images/platforms/metatrader4.png" alt="" width="22" height="22" style={{ borderRadius: "4px", verticalAlign: "middle", marginRight: "8px" }} /> **MetaTrader 4** | Multi-asset | Yes | Yes | Yes | `mt4` |
 
 <Note>
-**MetaTrader 4** is listed in Add account but not yet connectable. **Tradier** is currently disabled. Alpaca and DxTrade are not available for new connections.
+**MetaTrader 4** is live — connectable and copy-capable. Copy trading is supported on all 23 platforms. **Tradier** is currently disabled. Alpaca and DxTrade are not available for new connections.
 </Note>
 
 ---
@@ -44,7 +45,7 @@ Connect one or more accounts from **Add account** on the [Accounts](/accounts) p
 - **See in one place** — Connected accounts appear on [Accounts](/accounts) with portfolio value, trades, and status.
 - **Trade** — Use the [Trade](/trading) page to place orders on the selected account (order types depend on the broker).
 - **Algorithms** — Run Hextrade algorithms on connected futures-capable accounts. Oanda is excluded from futures algorithms.
-- **Copy trade** — Use these 5 platforms as master or follower in [Copy Trading](/copy-trading/setup): Topstep, Tradovate, NinjaTrader, Rithmic, and Volumetrica.
+- **Copy trade** — Copy trading on all 23 platforms. Use any connected account as master or follower in [Copy Trading](/copy-trading/setup).
 - **Webhooks** — Drive orders from TradingView on webhook-enabled platforms. See [TradingView webhooks](/external-algorithms/tradingview-webhooks).
 
 ---
@@ -79,9 +80,9 @@ Futures. Connect with username, password, and environment (demo or live). NinjaT
 
 Low-latency futures. Connect with server, username, and password, then select the account. Supports algorithms, webhooks, and copy trading.
 
-### TradeLocker / MatchTrader / Plus500 / MetaTrader 5
+### TradeLocker / MatchTrader / Plus500 / MetaTrader 5 / MetaTrader 4
 
-Multi-asset and prop-firm platforms. Connect via each platform’s login flow. Algorithms and webhooks are supported; copy trading is not.
+Multi-asset and prop-firm platforms. Connect via each platform’s login flow. Algorithms, webhooks, and copy trading are supported.
 
 ### Oanda
 
