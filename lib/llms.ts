@@ -15,7 +15,7 @@ export function llmsTextHeaders() {
 export function extraLlmsSections(): string[] {
   return [
     "## Pricing",
-    "- Pricing: https://hextrade.io/pricing-plans (Free $0 / Basic $50/mo / Premium $75/wk, $275/mo or $450 per 3 months / Ultimate $5,000 + $20/mo). There is no Enterprise plan.",
+    "- Pricing: https://hextrade.io/pricing-plans (Basic $50/mo with a 7-day free trial, cancel anytime / Premium $75/wk, $275/mo or $450 per 3 months / Ultimate $5,000 + $20/mo). There is no Free or Enterprise plan.",
     "",
     "## Comparisons",
     "- [HexTrade vs PickMyTrade](https://hextrade.io/compare/hextrade-vs-pickmytrade)",

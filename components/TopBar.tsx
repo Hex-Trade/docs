@@ -18,7 +18,7 @@ export function TopBar({ items, discordOnline }: { items: SearchItem[]; discordO
             Dashboard
           </a>
           <a href="https://dash.hextrade.io/signup" className="hidden text-muted transition hover:text-text sm:inline">
-            Register Free
+            Start free trial
           </a>
           <DiscordWidget initialOnline={discordOnline} />
           <ThemeToggle />
