@@ -1,3 +1,4 @@
+import { PageWalkthroughs } from "./mdx/Video";
 import { Suspense } from "react";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
@@ -29,6 +30,7 @@ export async function DocPage({ slug }: { slug: string }) {
           ) : null}
           <h1>{doc.frontmatter.title}</h1>
           {doc.frontmatter.description ? <p className="mt-0 mb-6 text-muted">{doc.frontmatter.description}</p> : null}
+          <PageWalkthroughs slug={doc.slug} />
           <div className="docs-prose">
             <MDXRemote
               source={doc.content}
