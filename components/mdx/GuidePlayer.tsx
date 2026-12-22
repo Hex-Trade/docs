@@ -22,8 +22,8 @@ export function GuidePlayer({ clips }: { clips: Clip[] }) {
         ) : <span className="flex-1 text-sm font-semibold">{clip.title}</span>}
         <span className="shrink-0 text-xs text-muted">{clip.seconds}s · Demo</span>
       </div>
-      <video key={clip.src} src={clip.src + "#t=0.1"} aria-label={clip.title}
-        controls playsInline preload="metadata" className="block aspect-video w-full bg-black" />
+      <video key={clip.src} src={clip.src + "?v=fullframe1#t=0.1"} aria-label={clip.title}
+        controls playsInline preload="metadata" className="block h-auto w-full object-contain bg-black" />
       {["/videos/13-demo.mp4", "/videos/14-demo.mp4"].includes(clip.src) && (
         <p className="px-4 py-2 text-xs text-muted">Historical figures from the <a className="underline" href="https://hextrade.io/algos-showcase">HexTrade showcase</a> can change. They are not live account results.</p>
       )}
