@@ -38,18 +38,14 @@ export const guides = [
     "broker": false
   },
   {
-    "src": "/videos/04-connect.mp4",
-    "title": "Connect a broker",
-    "seconds": 24,
+    "src": "/videos/04-demo.mp4",
+    "title": "Connect a Tradovate demo",
+    "seconds": 14,
     "steps": [
-      "Open Add Account from the Accounts toolbar.",
-      "Choose Tradovate from the platform list.",
-      "Check that Demo is selected.",
-      "Enter the broker username.",
-      "Enter the broker password.",
-      "Verify credentials to see available accounts.",
-      "Select the practice account you want to link.",
-      "Choose Add Account after checking the selection."
+      "Open Add Account and select Tradovate.",
+      "Choose Demo and enter your Tradovate credentials.",
+      "Verify the login. Check the accounts you want to link.",
+      "Select Add Account, then check for Connected."
     ],
     "broker": false
   },
@@ -126,70 +122,67 @@ export const guides = [
     "broker": false
   },
   {
-    "src": "/videos/11-calendar.mp4",
-    "title": "Switch calendar views",
-    "seconds": 11,
+    "src": "/videos/11-demo.mp4",
+    "title": "Change the calendar view",
+    "seconds": 7,
     "steps": [
-      "Select Month to see the release schedule.",
-      "Switch to Week for a closer look.",
-      "Choose Day for a single session.",
-      "Return to List to scan events in order."
+      "Switch between the monthly and weekly schedules.",
+      "Choose List to see releases in time order."
     ],
     "broker": false
   },
   {
-    "src": "/videos/12-impact.mp4",
-    "title": "Filter economic releases",
-    "seconds": 12,
+    "src": "/videos/12-demo.mp4",
+    "title": "Filter releases and enable alerts",
+    "seconds": 8,
     "steps": [
-      "Select High to focus on high-impact releases.",
-      "Move to the next week.",
-      "Select Today to return to the current week.",
-      "Choose All news to restore every impact level."
+      "Select High to focus on major economic releases.",
+      "Turn on Alerts for release notifications.",
+      "Review the release and compare actual with expected."
     ],
     "broker": false
   },
   {
-    "src": "/videos/13-search.mp4",
+    "src": "/videos/13-demo.mp4",
     "title": "Find a strategy",
-    "seconds": 9,
+    "seconds": 10,
     "steps": [
-      "Search by instrument or strategy name.",
-      "Select the star to save a favorite.",
-      "Use the favorites filter to narrow the catalog."
+      "Type a strategy name in Search algorithms.",
+      "Check the matching name and market.",
+      "Read the curve alongside the trade count and win rate."
     ],
     "broker": false
   },
   {
-    "src": "/videos/14-layout.mp4",
+    "src": "/videos/14-demo.mp4",
     "title": "Change the catalog view",
     "seconds": 9,
     "steps": [
-      "Use Layout to switch the catalog view.",
-      "Choose 1Y for the past year.",
-      "Open Sort to compare strategies on one metric."
+      "Open the layout menu next to Sort.",
+      "Choose two columns for larger charts.",
+      "Open Sort to see the available metrics."
     ],
     "broker": false
   },
   {
-    "src": "/videos/15-analytics.mp4",
-    "title": "Review one account",
-    "seconds": 9,
+    "src": "/videos/15-demo.mp4",
+    "title": "Filter account performance",
+    "seconds": 8,
     "steps": [
-      "Open All Accounts.",
-      "Select a single practice account.",
-      "Open the date filter and choose a reporting period."
+      "Check combined results in Performance.",
+      "Hover over the curve to inspect a trading day.",
+      "Open All Accounts and choose one demo account."
     ],
     "broker": false
   },
   {
-    "src": "/videos/16-trades.mp4",
-    "title": "Find the trade log",
-    "seconds": 10,
+    "src": "/videos/16-demo.mp4",
+    "title": "Review trades for one account",
+    "seconds": 7,
     "steps": [
-      "Switch from Performance to Trades.",
-      "Open the account filter to narrow the trade list.",
-      "Select the account you want to review."
+      "Choose a connected account from the filter.",
+      "Open Trades to see fills and closed results.",
+      "Compare entry, exit, commission and time in the trade."
     ],
     "broker": false
   },
@@ -255,14 +248,13 @@ export const guides = [
     "broker": false
   },
   {
-    "src": "/videos/22-bulk.mp4",
-    "title": "Use bulk actions",
-    "seconds": 13,
+    "src": "/videos/22-demo.mp4",
+    "title": "Rename accounts in bulk",
+    "seconds": 8,
     "steps": [
-      "Select the first account row.",
-      "Add another account to the selection.",
-      "Confirm the selected count on the bottom toolbar.",
-      "Open Algos to manage the selected accounts."
+      "Select the accounts you want to rename.",
+      "Choose Edit and enter a common base name.",
+      "Check the numbered preview, then select Update Names."
     ],
     "broker": false
   },
@@ -476,14 +468,14 @@ export const guides = [
     "broker": false
   },
   {
-    "src": "/videos/42-alert.mp4",
-    "title": "Compare alert formats",
-    "seconds": 13,
+    "src": "/videos/42-demo.mp4",
+    "title": "Build a custom TradingView alert",
+    "seconds": 11,
     "steps": [
-      "Open Webhooks for the private endpoint.",
-      "Open the Alert Builder in Setup Guide.",
-      "Switch to Alert for a custom signal.",
-      "Review the generated fields before copying the message."
+      "Switch from Strategy to Alert for a custom signal.",
+      "Review the action, quantity and destination accounts.",
+      "Select the ticker and check the generated JSON.",
+      "Copy the message for the TradingView alert."
     ],
     "broker": false
   },
@@ -578,14 +570,14 @@ export const guides = [
     "broker": false
   },
   {
-    "src": "/videos/51-tradovate.mp4",
-    "title": "Tradovate setup",
-    "seconds": 13,
+    "src": "/videos/51-demo.mp4",
+    "title": "Link Tradovate practice accounts",
+    "seconds": 12,
     "steps": [
-      "Open Add Account on the Accounts page.",
-      "Select Tradovate in the platform list.",
-      "Use the matching environment and your broker login.",
-      "Check the login details before verifying access."
+      "Select Tradovate and set the server to Demo.",
+      "Enter your broker login and verify credentials.",
+      "Check the accounts and select Add Account.",
+      "Confirm each account shows Connected."
     ],
     "broker": true
   },
@@ -843,48 +835,307 @@ export const guides = [
       "Keep trial credentials private and select Demo when connecting."
     ],
     "broker": false
+  },
+  {
+    "src": "/videos/74-demo.mp4",
+    "title": "Inspect a day on the P&L calendar",
+    "seconds": 8,
+    "steps": [
+      "Scroll below Performance to the monthly calendar.",
+      "Use the month controls to find the trading period.",
+      "Select a trading day to see its individual results."
+    ],
+    "broker": false
+  },
+  {
+    "src": "/videos/75-demo.mp4",
+    "title": "Open a trade from the algorithm calendar",
+    "seconds": 11,
+    "steps": [
+      "Scroll down to the algorithm’s monthly P&L.",
+      "Select a day to list the closed trades.",
+      "Open a trade to inspect the entry and exit on the chart.",
+      "Close the chart to return to the daily breakdown."
+    ],
+    "broker": false
+  },
+  {
+    "src": "/videos/76-demo.mp4",
+    "title": "Open the chart for a closed trade",
+    "seconds": 9,
+    "steps": [
+      "Select a trade from the history table.",
+      "Compare the marked entry and exit against price.",
+      "Close the chart and choose another row.",
+      "Review the direction and timing of the next trade."
+    ],
+    "broker": false
+  },
+  {
+    "src": "/videos/77-demo.mp4",
+    "title": "Pause and resume selected accounts",
+    "seconds": 12,
+    "steps": [
+      "Select the demo accounts and review the count.",
+      "Choose Pause and verify the status on each row.",
+      "Select the accounts again before resuming.",
+      "Choose Unpause and check that they reconnect."
+    ],
+    "broker": false
+  },
+  {
+    "src": "/videos/78-demo.mp4",
+    "title": "Find Emergency Flatten",
+    "seconds": 5,
+    "steps": [
+      "Open the account menu and choose Emergency Flatten.",
+      "Check the account and warning before confirming."
+    ],
+    "broker": false
+  },
+  {
+    "src": "/videos/79-demo.mp4",
+    "title": "Compare test results by period",
+    "seconds": 10,
+    "steps": [
+      "Open Advanced to inspect the available test results.",
+      "Compare the runs in the results table.",
+      "Use the heatmap and chart to inspect the selected run."
+    ],
+    "broker": false
+  },
+  {
+    "src": "/videos/80-demo.mp4",
+    "title": "Explore an algorithm chart",
+    "seconds": 14,
+    "steps": [
+      "Open Chart from the algorithm performance page.",
+      "Inspect the markers against the price candles.",
+      "Open the interval selector to change the timeframe.",
+      "Review the same trade at the new interval."
+    ],
+    "broker": false
   }
 ];
 
 export const playlists: Record<string, number[]> = {
-  "calendar": [11, 12],
-  "algorithms": [13, 14, 20, 21, 44, 65, 66],
-  "analytics": [15, 16],
-  "copy-trading": [17, 18],
-  "webhooks": [19, 43, 41, 42, 49, 64, 50, 71],
-  "accounts": [22, 23, 25, 45, 24, 70, 71, 72, 73, 20, 19],
-  "trading": [26, 27],
-  "portfolio": [28, 37, 29, 30, 31, 32, 33, 34, 35, 36, 47, 46, 38, 67, 68, 69, 39, 40],
-  "pine-script-alerts": [41, 42, 43, 50],
-  "symbol-mapping": [49, 65],
-  "webhook-troubleshooting": [50, 71, 49, 43],
-  "tradovate": [51, 73, 64],
-  "ninjatrader": [52],
-  "topstep": [53],
-  "rithmic": [54],
-  "volumetrica": [55],
-  "cqg": [56],
-  "tradelocker": [57],
-  "plus500": [58],
-  "matchtrader": [59],
-  "mt5": [60],
-  "oanda": [61],
-  "ctrader": [62],
-  "hyperliquid": [63],
-  "tradovate-webhook": [64, 71, 43, 50],
-  "prop-firm-rules": [66, 12, 18],
-  "position-sizing": [70, 65, 18],
-  "brokers": [4, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63],
-  "subscriptions": [3, 48],
-  "discord": [5, 8],
-  "futures": [65, 70],
-  "cfds": [70],
-  "crypto": [63],
-  "drawdown": [29, 31, 34],
-  "faq": [1, 2, 3, 4],
-  "faq-account": [5, 6, 10, 48],
-  "faq-brokers": [4, 73],
-  "faq-algorithms": [13, 20, 44],
-  "faq-copy-trading": [17, 18],
-  "faq-tradingview": [19, 41, 42, 50],
+  "calendar": [
+    11,
+    12
+  ],
+  "algorithms": [
+    13,
+    14,
+    20,
+    21,
+    44,
+    65,
+    66,
+    80,
+    75,
+    76
+  ],
+  "analytics": [
+    15,
+    16,
+    74
+  ],
+  "copy-trading": [
+    17,
+    18
+  ],
+  "webhooks": [
+    19,
+    43,
+    41,
+    42,
+    49,
+    64,
+    50,
+    71
+  ],
+  "accounts": [
+    22,
+    77,
+    78,
+    23,
+    25,
+    45,
+    24,
+    70,
+    71,
+    72,
+    73,
+    20,
+    19
+  ],
+  "trading": [
+    26,
+    27,
+    78
+  ],
+  "portfolio": [
+    28,
+    37,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    47,
+    46,
+    38,
+    67,
+    68,
+    69,
+    39,
+    40,
+    79
+  ],
+  "pine-script-alerts": [
+    41,
+    42,
+    43,
+    50
+  ],
+  "symbol-mapping": [
+    49,
+    65
+  ],
+  "webhook-troubleshooting": [
+    50,
+    71,
+    49,
+    43
+  ],
+  "tradovate": [
+    51,
+    73,
+    64
+  ],
+  "ninjatrader": [
+    52
+  ],
+  "topstep": [
+    53
+  ],
+  "rithmic": [
+    54
+  ],
+  "volumetrica": [
+    55
+  ],
+  "cqg": [
+    56
+  ],
+  "tradelocker": [
+    57
+  ],
+  "plus500": [
+    58
+  ],
+  "matchtrader": [
+    59
+  ],
+  "mt5": [
+    60
+  ],
+  "oanda": [
+    61
+  ],
+  "ctrader": [
+    62
+  ],
+  "hyperliquid": [
+    63
+  ],
+  "tradovate-webhook": [
+    64,
+    71,
+    43,
+    50
+  ],
+  "prop-firm-rules": [
+    66,
+    12,
+    18
+  ],
+  "position-sizing": [
+    70,
+    65,
+    18
+  ],
+  "brokers": [
+    4,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "subscriptions": [
+    3,
+    48
+  ],
+  "discord": [
+    5,
+    8
+  ],
+  "futures": [
+    65,
+    70
+  ],
+  "cfds": [
+    70
+  ],
+  "crypto": [
+    63
+  ],
+  "drawdown": [
+    29,
+    31,
+    34
+  ],
+  "faq": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "faq-account": [
+    5,
+    6,
+    10,
+    48
+  ],
+  "faq-brokers": [
+    4,
+    73
+  ],
+  "faq-algorithms": [
+    13,
+    20,
+    44
+  ],
+  "faq-copy-trading": [
+    17,
+    18
+  ],
+  "faq-tradingview": [
+    19,
+    41,
+    42,
+    50
+  ]
 };

@@ -24,6 +24,9 @@ export function GuidePlayer({ clips }: { clips: Clip[] }) {
       </div>
       <video key={clip.src} src={clip.src + "#t=0.1"} aria-label={clip.title}
         controls playsInline preload="metadata" className="block aspect-video w-full bg-black" />
+      {["/videos/13-demo.mp4", "/videos/14-demo.mp4"].includes(clip.src) && (
+        <p className="px-4 py-2 text-xs text-muted">Historical figures from the <a className="underline" href="https://hextrade.io/algos-showcase">HexTrade showcase</a> can change. They are not live account results.</p>
+      )}
       {(pricing || clip.broker) && (
         <div className="px-4 pt-3 text-xs text-muted">
           {pricing ? "This demo shows a subscribed account. Check Subscriptions for current prices and available plans."
