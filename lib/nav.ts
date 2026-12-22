@@ -2,7 +2,6 @@ import type { LucideIcon } from "lucide-react";
 import {
   BarChart3,
   CalendarDays,
-  CandlestickChart,
   BookOpen,
   CircleDollarSign,
   Coins,
@@ -68,7 +67,6 @@ export const nav: NavGroup[] = [
       { title: "Webhook troubleshooting", href: "/webhook-troubleshooting", slug: "webhook-troubleshooting", icon: CircleHelp },
       { title: "Symbol mapping", href: "/symbol-mapping", slug: "symbol-mapping", icon: Scale },
       { title: "Tradovate webhook", href: "/tradovate-webhook", slug: "tradovate-webhook", icon: TrendingUp, image: "/images/platforms/tradovate.png" },
-      { title: "Trading", href: "/trading", slug: "trading", icon: CandlestickChart },
       { title: "Analytics", href: "/analytics", slug: "analytics", icon: PieChart },
       { title: "Calendar", href: "/calendar", slug: "calendar", icon: CalendarDays },
     ],

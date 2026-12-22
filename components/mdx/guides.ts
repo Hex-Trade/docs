@@ -290,30 +290,6 @@ export const guides = [
     "broker": false
   },
   {
-    "src": "/videos/26-positions.mp4",
-    "title": "Review order status",
-    "seconds": 10,
-    "steps": [
-      "Select Pending to look for working orders.",
-      "Open Closed Positions for completed trades.",
-      "Return to Positions to check open exposure."
-    ],
-    "broker": false
-  },
-  {
-    "src": "/videos/27-ticket.mp4",
-    "title": "Inspect the order ticket",
-    "seconds": 16,
-    "steps": [
-      "Choose the instrument in the quote list.",
-      "Open the order type selector.",
-      "Review the order type before setting quantity.",
-      "Use the size control and verify the units.",
-      "Check direction and size. Buy and Sell can submit orders."
-    ],
-    "broker": false
-  },
-  {
     "src": "/videos/28-builder.mp4",
     "title": "Build a portfolio",
     "seconds": 13,
@@ -928,17 +904,17 @@ export const playlists: Record<string, number[]> = {
     14,
     20,
     21,
-    44,
-    65,
-    66,
-    80,
-    75,
-    76
+    42,
+    63,
+    64,
+    78,
+    73,
+    74
   ],
   "analytics": [
     15,
     16,
-    74
+    72
   ],
   "copy-trading": [
     17,
@@ -946,130 +922,127 @@ export const playlists: Record<string, number[]> = {
   ],
   "webhooks": [
     19,
-    43,
     41,
-    42,
-    49,
-    64,
-    50,
-    71
+    39,
+    40,
+    47,
+    62,
+    48,
+    69
   ],
   "accounts": [
     22,
-    77,
-    78,
+    75,
+    76,
     23,
     25,
-    45,
+    43,
     24,
+    68,
+    69,
     70,
     71,
-    72,
-    73,
     20,
     19
   ],
-  "trading": [
-    26,
-    27,
-    78
-  ],
   "portfolio": [
+    26,
+    35,
+    27,
     28,
-    37,
     29,
     30,
     31,
     32,
     33,
     34,
-    35,
+    45,
+    44,
     36,
-    47,
-    46,
-    38,
+    65,
+    66,
     67,
-    68,
-    69,
-    39,
-    40,
-    79
+    37,
+    38,
+    77
   ],
   "pine-script-alerts": [
+    39,
+    40,
     41,
-    42,
-    43,
-    50
+    48
   ],
   "symbol-mapping": [
-    49,
-    65
-  ],
-  "webhook-troubleshooting": [
-    50,
-    71,
-    49,
-    43
-  ],
-  "tradovate": [
-    51,
-    73,
-    64
-  ],
-  "ninjatrader": [
-    52
-  ],
-  "topstep": [
-    53
-  ],
-  "rithmic": [
-    54
-  ],
-  "volumetrica": [
-    55
-  ],
-  "cqg": [
-    56
-  ],
-  "tradelocker": [
-    57
-  ],
-  "plus500": [
-    58
-  ],
-  "matchtrader": [
-    59
-  ],
-  "mt5": [
-    60
-  ],
-  "oanda": [
-    61
-  ],
-  "ctrader": [
-    62
-  ],
-  "hyperliquid": [
+    47,
     63
   ],
-  "tradovate-webhook": [
-    64,
+  "webhook-troubleshooting": [
+    48,
+    69,
+    47,
+    41
+  ],
+  "tradovate": [
+    49,
     71,
-    43,
+    62
+  ],
+  "ninjatrader": [
     50
   ],
+  "topstep": [
+    51
+  ],
+  "rithmic": [
+    52
+  ],
+  "volumetrica": [
+    53
+  ],
+  "cqg": [
+    54
+  ],
+  "tradelocker": [
+    55
+  ],
+  "plus500": [
+    56
+  ],
+  "matchtrader": [
+    57
+  ],
+  "mt5": [
+    58
+  ],
+  "oanda": [
+    59
+  ],
+  "ctrader": [
+    60
+  ],
+  "hyperliquid": [
+    61
+  ],
+  "tradovate-webhook": [
+    62,
+    69,
+    41,
+    48
+  ],
   "prop-firm-rules": [
-    66,
+    64,
     12,
     18
   ],
   "position-sizing": [
-    70,
-    65,
+    68,
+    63,
     18
   ],
   "brokers": [
     4,
+    49,
+    50,
     51,
     52,
     53,
@@ -1080,32 +1053,30 @@ export const playlists: Record<string, number[]> = {
     58,
     59,
     60,
-    61,
-    62,
-    63
+    61
   ],
   "subscriptions": [
     3,
-    48
+    46
   ],
   "discord": [
     5,
     8
   ],
   "futures": [
-    65,
-    70
+    63,
+    68
   ],
   "cfds": [
-    70
+    68
   ],
   "crypto": [
-    63
+    61
   ],
   "drawdown": [
+    27,
     29,
-    31,
-    34
+    32
   ],
   "faq": [
     1,
@@ -1117,16 +1088,16 @@ export const playlists: Record<string, number[]> = {
     5,
     6,
     10,
-    48
+    46
   ],
   "faq-brokers": [
     4,
-    73
+    71
   ],
   "faq-algorithms": [
     13,
     20,
-    44
+    42
   ],
   "faq-copy-trading": [
     17,
@@ -1134,8 +1105,8 @@ export const playlists: Record<string, number[]> = {
   ],
   "faq-tradingview": [
     19,
-    41,
-    42,
-    50
+    39,
+    40,
+    48
   ]
 };

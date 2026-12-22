@@ -76,7 +76,6 @@
           "copy-trading/setup",
           "portfolio",
           "external-algorithms/tradingview-webhooks",
-          "trading",
           "analytics",
           "calendar"
         ]

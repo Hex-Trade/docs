@@ -2,7 +2,6 @@ import Link from "next/link";
 import {
   BarChart3,
   CalendarDays,
-  CandlestickChart,
   Crown,
   Cpu,
   List,
@@ -17,7 +16,6 @@ const pages: { href: string; title: string; use: string; icon: LucideIcon }[] = 
   { href: "/algorithms", title: "Algos", use: "Catalog, metrics, attach an account", icon: Cpu },
   { href: "/copy-trading", title: "Copy Trade", use: "Master / follower groups", icon: Users },
   { href: "/portfolio", title: "Portfolio", use: "Mix, optimize, and deploy strategies", icon: BarChart3 },
-  { href: "/trading", title: "Trade", use: "Manual orders and charts", icon: CandlestickChart },
   { href: "/analytics", title: "Analytics", use: "Live P&L and account performance", icon: PieChart },
   { href: "/calendar", title: "Calendar", use: "Macro events that can move markets", icon: CalendarDays },
   { href: "/subscriptions", title: "Subscriptions", use: "Plan, limits, algorithm access", icon: Crown },
