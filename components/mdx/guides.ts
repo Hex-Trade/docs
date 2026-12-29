@@ -30,7 +30,7 @@ export const guides = [
     "title": "Compare plans",
     "seconds": 13,
     "steps": [
-      "Check which features your plan includes.",
+      "Check which features Basic, Premium, and Ultimate include. Basic includes a 7-day free trial ($50/month after).",
       "Select Weekly to see the shorter billing cycle.",
       "Switch to Monthly to compare the price.",
       "Choose Get Started and review checkout before paying."
