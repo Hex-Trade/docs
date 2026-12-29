@@ -188,7 +188,7 @@ export function Sidebar({
           </a>
           <span className="text-border-strong">·</span>
           <a href="https://dash.hextrade.io/signup" className="text-muted transition hover:text-text">
-            Register
+            Start free trial
           </a>
           <div className="ml-auto">
             <ThemeToggle />
