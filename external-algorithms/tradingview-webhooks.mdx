@@ -122,7 +122,7 @@ Every webhook payload **must** include:
 | Field | Description |
 |-------|-------------|
 | `platformType` | The broker — `topstep`, `tradovate`, `ninjatrader`, `rithmic`, `tradelocker`, `mt5`, etc. |
-| `accountId` | Your account ID from the [Accounts page](https://dash.hextrade.io/accounts). |
+| `accountId` | Your account ID from the [Accounts page](https://app.hextrade.io/accounts). |
 | `symbol` or `ticker` | The instrument to trade. |
 | `quantity` | Number of contracts or shares. |
 | `side` or `action` | `buy` or `sell`. |
@@ -212,7 +212,7 @@ You can add these optional fields to control logging, risk limits, session/day f
 
 <Steps>
 <Step title="Get your Webhook URL">
-Visit [**dash.hextrade.io/accounts**](https://dash.hextrade.io/accounts) and open the **Webhooks** section.
+Visit [**app.hextrade.io/accounts**](https://app.hextrade.io/accounts) and open the **Webhooks** section.
 
 Copy your unique Hextrade webhook URL — it looks like:
 ```
@@ -319,4 +319,4 @@ TradingView alerts have a **delivery delay** of up to a few seconds. For highly 
 
 - Your webhook URL contains a **unique token** — keep it private.
 - Do not share your webhook URL publicly (e.g. in Discord or GitHub).
-- If compromised, regenerate your token from the [Accounts page](https://dash.hextrade.io/accounts).
+- If compromised, regenerate your token from the [Accounts page](https://app.hextrade.io/accounts).

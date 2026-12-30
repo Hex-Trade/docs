@@ -47,7 +47,7 @@ export function DocsShell({
               <Menu size={18} />
             </button>
             <Logo compact />
-            <a href="https://dash.hextrade.io" className="text-sm text-accent">
+            <a href="https://app.hextrade.io" className="text-sm text-accent">
               Dashboard
             </a>
           </header>
