@@ -12,6 +12,8 @@ keywords:
 
 Use a personal API key to connect your own tools to HexTrade. The same key authenticates the REST API, the MCP server, and the stream ticket used for the real-time WebSocket.
 
+Step-by-step from the dashboard **Settings → API → Guide**: [API setup guide](/api-setup-guide).
+
 <Warning>
   There is no read-only scope. The same key can read data and place orders or manage accounts. Treat it like a password.
 </Warning>
@@ -31,7 +33,7 @@ Open **Settings → API** at [app.hextrade.io/settings?tab=api](https://app.hext
 
 **Regenerate** replaces the current key. **Revoke** deletes it. One key per user.
 
-The key cannot access profile, billing, or admin areas.
+The key cannot access name, email, phone, TradingView, or Discord.
 
 ## Authentication
 
@@ -46,6 +48,8 @@ Do not put the key on the WebSocket. Mint a short-lived ticket first (see [Real-
 ## REST API
 
 Base URL: `https://core.hextrade.io`
+
+Trading paths (positions, orders, flatten, pause, link, stream ticket) are in the [API setup guide](/api-setup-guide).
 
 ### Algorithm endpoints
 

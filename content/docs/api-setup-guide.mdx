@@ -1,0 +1,112 @@
+---
+title: API setup guide
+seoTitle: HexTrade API Setup Guide — Key, REST, MCP & WebSocket
+description: The same setup guide as Settings → API — generate a key, copy MCP/REST/WebSocket URLs, authenticate, and call the trading endpoints.
+keywords:
+  - HexTrade API setup
+  - API key
+  - MCP
+  - REST
+  - WebSocket
+---
+
+This is the same setup guide as the expandable **Guide** on **Settings → API**. Open the panel at [app.hextrade.io/settings?tab=api](https://app.hextrade.io/settings?tab=api).
+
+MCP tools, algorithm catalog REST, and the WebSocket handshake are on [API, MCP & real-time signals](/api-mcp).
+
+## 1. Generate a key
+
+<Steps>
+  <Step title="Open Settings → API">
+    Go to [app.hextrade.io/settings?tab=api](https://app.hextrade.io/settings?tab=api).
+  </Step>
+  <Step title="Generate">
+    Click **Generate** and confirm. The `hxt_` key is shown once — copy it immediately. It will not be shown again.
+  </Step>
+</Steps>
+
+**Regenerate** replaces the current key. The new key is shown once. **Revoke** deletes it.
+
+<Warning>
+  Treat the key like a password. Never commit it or paste it in Discord.
+</Warning>
+
+## 2. Copy the endpoints
+
+The same panel lists three URLs you can copy:
+
+| Label | URL |
+| --- | --- |
+| MCP | `https://core.hextrade.io/mcp` |
+| REST | `https://core.hextrade.io` |
+| WS | `wss://ws.hextrade.io/v1` |
+
+The **{}** control next to MCP copies a ready-to-paste client config (step 5).
+
+## 3. Authenticate
+
+Send the key on every REST, MCP, and stream-ticket request:
+
+```http
+Authorization: Bearer hxt_…
+```
+
+Do not put the key on the WebSocket. Mint a ticket first (step 4).
+
+## 4. REST and stream ticket
+
+This is the dashboard **Guide** (the text **Copy setup** copies):
+
+```http
+Authorization: Bearer hxt_…
+GET  /positions                     # all live open positions, direction, PnL, SL/TP & algos
+POST /accounts/:id/orders           # place market, limit, stop, or stop_limit (+ SL/TP, flip)
+POST /accounts/:id/positions/close  # close one position (optional brokerPositionId / partial qty)
+POST /accounts/:id/positions/protection | /orders/modify | /orders/cancel | /flatten
+PUT  /accounts/:id/pause | POST /accounts/link | POST /stream/ticket
+# ticket on the socket, never the key
+# full trading, positions, accounts & algos — not name, email, phone, TradingView, or Discord
+```
+
+Relative paths on the `POST /accounts/:id/…` line are under that account: `/positions/protection`, `/orders/modify`, `/orders/cancel`, and `/flatten`.
+
+| Method | Path | From the in-app guide |
+| --- | --- | --- |
+| `GET` | `/positions` | All live open positions, direction, PnL, SL/TP & algos |
+| `POST` | `/accounts/:id/orders` | Place market, limit, stop, or stop_limit (+ SL/TP, flip) |
+| `POST` | `/accounts/:id/positions/close` | Close one position (optional `brokerPositionId` / partial qty) |
+| `POST` | `/accounts/:id/positions/protection` | Position protection |
+| `POST` | `/accounts/:id/orders/modify` | Modify an order |
+| `POST` | `/accounts/:id/orders/cancel` | Cancel an order |
+| `POST` | `/accounts/:id/flatten` | Flatten |
+| `PUT` | `/accounts/:id/pause` | Pause the account |
+| `POST` | `/accounts/link` | Link an account |
+| `POST` | `/stream/ticket` | Mint a stream ticket |
+
+`:id` is the HexTrade account id.
+
+Put the **ticket on the socket, never the key**. Full connect steps: [Real-time WebSocket](/api-mcp#real-time-websocket).
+
+The key covers live trading, positions, accounts, and algos. It does **not** access name, email, phone, TradingView, or Discord.
+
+## 5. MCP client config
+
+Point any MCP client at the MCP URL with the same Bearer key. This is the JSON the dashboard **{}** control copies:
+
+```json
+{
+  "mcpServers": {
+    "hextrade": {
+      "type": "http",
+      "url": "https://core.hextrade.io/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_API_KEY"
+      }
+    }
+  }
+}
+```
+
+Replace `YOUR_API_KEY` with your `hxt_` key.
+
+The MCP server is POST-only Streamable HTTP. Tool list: [MCP server](/api-mcp#mcp-server).

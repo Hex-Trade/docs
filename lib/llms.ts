@@ -61,6 +61,7 @@ export function buildLlmsTxt() {
     `- ${site.url}/faq-tradingview : TradingView webhook FAQ`,
     `- ${site.url}/faq-copy-trading : Copy trading FAQ`,
     `- ${site.url}/api-mcp : API, MCP server, and real-time algorithm signals`,
+    `- ${site.url}/api-setup-guide : API setup guide from Settings → API`,
     "",
     "## All docs",
     ...flatPages.map((page) => {

@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "/symbol-mapping",
       "/tradovate-webhook",
       "/api-mcp",
+      "/api-setup-guide",
     ]);
     const p2 = new Set([
       "/tradovate",
