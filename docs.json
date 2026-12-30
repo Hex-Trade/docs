@@ -87,6 +87,7 @@
           "subscriptions",
           "settings",
           "api-mcp",
+          "api-setup-guide",
           "other-features/discord"
         ]
       }
