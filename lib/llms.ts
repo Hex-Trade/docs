@@ -60,6 +60,7 @@ export function buildLlmsTxt() {
     `- ${site.url}/portfolio : Portfolio builder`,
     `- ${site.url}/faq-tradingview : TradingView webhook FAQ`,
     `- ${site.url}/faq-copy-trading : Copy trading FAQ`,
+    `- ${site.url}/api-mcp : API, MCP server, and real-time algorithm signals`,
     "",
     "## All docs",
     ...flatPages.map((page) => {

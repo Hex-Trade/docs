@@ -19,7 +19,7 @@ const pages: { href: string; title: string; use: string; icon: LucideIcon }[] = 
   { href: "/analytics", title: "Analytics", use: "Live P&L and account performance", icon: PieChart },
   { href: "/calendar", title: "Calendar", use: "Macro events that can move markets", icon: CalendarDays },
   { href: "/subscriptions", title: "Subscriptions", use: "Plan, limits, algorithm access", icon: Crown },
-  { href: "/settings", title: "Settings", use: "Profile, 2FA, notifications, Aqua theme, API token", icon: Settings },
+  { href: "/settings", title: "Settings", use: "Profile, 2FA, notifications, Aqua theme, API key", icon: Settings },
 ];
 
 export function DashboardPagesTable() {
