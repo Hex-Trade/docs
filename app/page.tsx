@@ -7,7 +7,7 @@ export function generateMetadata(): Metadata {
   const doc = getDoc("index");
   return buildDocMetadata({
     title: doc.frontmatter.seoTitle ?? doc.frontmatter.title,
-    description: doc.frontmatter.description,
+    description: doc.frontmatter.seoDescription ?? doc.frontmatter.description,
     path: "/",
     keywords: doc.frontmatter.keywords,
   });

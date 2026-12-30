@@ -12,6 +12,7 @@ export type DocFrontmatter = {
   title: string;
   description?: string;
   seoTitle?: string;
+  seoDescription?: string;
   keywords?: string[];
 };
 
