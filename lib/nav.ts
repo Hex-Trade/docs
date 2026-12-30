@@ -8,6 +8,7 @@ import {
   Crown,
   Cpu,
   Home,
+  KeyRound,
   Landmark,
   Layers,
   Link2,
@@ -118,6 +119,7 @@ export const nav: NavGroup[] = [
     pages: [
       { title: "Subscriptions", href: "/subscriptions", slug: "subscriptions", icon: Crown },
       { title: "Settings", href: "/settings", slug: "settings", icon: Settings },
+      { title: "API, MCP & signals", href: "/api-mcp", slug: "api-mcp", icon: KeyRound },
       { title: "Discord", href: "/discord", slug: "discord", icon: MessagesSquare, image: "/images/nav/discord.png" },
     ],
   },

@@ -233,28 +233,14 @@ Control snowflakes and other motion effects in seasonal themes.
 
 ---
 
-## API Token
+## API
 
-Generate a key to authenticate against the HexTrade API and access your trade feed from external tools or scripts.
+Generate a key on **Settings → API** (`/settings?tab=api`). Click **Generate** and confirm. The `hxt_` key is shown once.
 
-<video src="/videos/placeholder.mp4" controls />
+Send `Authorization: Bearer hxt_...` to the REST API, MCP server, and stream ticket endpoint. Full setup: [API, MCP & real-time signals](/api-mcp).
 
-<Steps>
-  <Step title="Expand API Token">
-    Open the **API Token** section on Settings.
-  </Step>
-  <Step title="Generate Key">
-    Click **Generate Key**. Copy the key immediately — it is shown only once.
-  </Step>
-  <Step title="Store the key">
-    Save it in a secret manager or environment variable. Use it on `wss://api.hextrade.io/alerts?apiKey=hxt_...` or `GET api.hextrade.io/user-webhooks/trades`.
-  </Step>
-</Steps>
-
-**Rotate or revoke:** Click **Regenerate Key** or **Revoke Key** at any time. Regenerating or revoking immediately invalidates the previous key.
-
-The in-page **Setup Guide** covers WebSocket frames (`trade`, `algoTrade`, subscribe/unsubscribe), keepalive pings, and REST history filters. The dashboard **Feed** page is a real-time monitor with stats by algo, open positions, and history.
+**Regenerate** replaces the current key. **Revoke** deletes it. One key per user.
 
 <Warning>
-  Never commit your API token to a public repository or share it in Discord. Treat it like a password. If it is compromised, generate a new token immediately.
+  Treat the key like a password. Never commit it or paste it in Discord. Rotate it if it leaks.
 </Warning>

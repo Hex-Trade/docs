@@ -1,0 +1,210 @@
+---
+title: API, MCP & real-time signals
+seoTitle: HexTrade API, MCP Server & Real-Time Algorithm Signals
+description: Connect your own systems to HexTrade with an API key — REST, the MCP server, and the real-time WebSocket for algorithm entries and exits.
+keywords:
+  - HexTrade API
+  - HexTrade MCP
+  - HexTrade WebSocket
+  - algorithm signals
+  - API key
+---
+
+Use a personal API key to connect your own tools to HexTrade. The same key authenticates the REST API, the MCP server, and the stream ticket used for the real-time WebSocket.
+
+<Warning>
+  There is no read-only scope. The same key can read data and place orders or manage accounts. Treat it like a password.
+</Warning>
+
+## Get an API key
+
+Open **Settings → API** at [app.hextrade.io/settings?tab=api](https://app.hextrade.io/settings?tab=api).
+
+<Steps>
+  <Step title="Generate">
+    Click **Generate** and confirm. The `hxt_` key is shown once — copy it immediately.
+  </Step>
+  <Step title="Store it privately">
+    Keep it in a secret manager or environment variable. Do not commit it or paste it in Discord.
+  </Step>
+</Steps>
+
+**Regenerate** replaces the current key. **Revoke** deletes it. One key per user.
+
+The key cannot access profile, billing, or admin areas.
+
+## Authentication
+
+Send the key on every REST, MCP, and ticket request:
+
+```http
+Authorization: Bearer hxt_...
+```
+
+Do not put the key on the WebSocket. Mint a short-lived ticket first (see [Real-time WebSocket](#real-time-websocket)).
+
+## REST API
+
+Base URL: `https://core.hextrade.io`
+
+### Algorithm endpoints
+
+| Method | Path | What it returns |
+| --- | --- | --- |
+| `GET` | `/catalog/algos` | Algorithm catalog |
+| `GET` | `/catalog/opens` | Current open algo positions |
+| `POST` | `/catalog/history` | Closed rounds and open positions for up to 100 algos |
+| `GET` | `/algos/:algoRef/trades` | Up to 20,000 signals |
+
+`POST /catalog/history` body:
+
+```json
+{
+  "ids": ["EXAMPLE"],
+  "since": "2026-12-01T00:00:00.000Z"
+}
+```
+
+`since` is optional and filters on exit time.
+
+Each signal from `GET /algos/:algoRef/trades` includes `_id`, `ticker`, `action`, `sentiment`, `quantity`, `price`, and `timestamp`.
+
+## MCP server
+
+URL: `https://core.hextrade.io/mcp`
+
+Stateless [Streamable HTTP](https://modelcontextprotocol.io/specification/2025-06-18/basic/transports#streamable-http). **POST only** (a GET probe returns 405). Authenticate with the same Bearer key.
+
+Point any MCP client at that URL:
+
+```json
+{
+  "mcpServers": {
+    "hextrade": {
+      "type": "http",
+      "url": "https://core.hextrade.io/mcp",
+      "headers": {
+        "Authorization": "Bearer hxt_..."
+      }
+    }
+  }
+}
+```
+
+Replace `hxt_...` with your key. The dashboard **Settings → API** panel copies this config for you.
+
+There are **38 tools**.
+
+**Read:** `list_open_positions`, `list_accounts`, `snapshots`, `account_positions`, `account_trades`, `account_executions`, `account_orders`, `analytics_summary`, `analytics_portfolio`, `list_algos`, `list_algo_subscriptions`, `list_copy_groups`, `list_brokers`, `list_broker_servers`, `entitlements`
+
+**Streaming:** `stream_ticket`
+
+**Trading and management:** `place_order`, `close_position`, `modify_position_protection`, `modify_order`, `cancel_order`, `flatten_account`, `flatten_accounts`, `validate_broker_account`, `add_account`, `discover_accounts`, `update_account`, `delete_account`, `pause_account`, `pause_accounts`, `reconnect_account`, `upsert_algo_subscription`, `update_algo_subscription`, `pause_algo_subscription`, `unlink_algo_subscription`, `start_copy_group`, `stop_copy_group`
+
+**Generic:** `hex_api` — GET calls to API endpoints
+
+<Warning>
+  Trading and management tools act on live connected accounts. Confirm the account and size before you call them.
+</Warning>
+
+## Real-time WebSocket
+
+URL: `wss://ws.hextrade.io/v1`
+
+<Steps>
+  <Step title="Mint a ticket">
+    `POST https://core.hextrade.io/stream/ticket` with the Bearer key. The ticket is valid for **300 seconds**.
+  </Step>
+  <Step title="Connect">
+    Open `wss://ws.hextrade.io/v1`.
+  </Step>
+  <Step title="Authenticate">
+    Send `{"type":"auth","ticket":"<ticket>","subscribe":["algos"]}`. Put the ticket on the socket, never the API key.
+  </Step>
+</Steps>
+
+Channels:
+
+| Channel | Default | Notes |
+| --- | --- | --- |
+| `executions` | Yes | Account executions |
+| `positions` | Yes | Account positions |
+| `algos` | No | HexTrade algorithm entries and exits. No initial snapshot. |
+
+Maximum **8** connections per user.
+
+```javascript
+const key = "hxt_...";
+
+const ticketRes = await fetch("https://core.hextrade.io/stream/ticket", {
+  method: "POST",
+  headers: { Authorization: `Bearer ${key}` },
+});
+const { ticket } = await ticketRes.json();
+
+const ws = new WebSocket("wss://ws.hextrade.io/v1");
+ws.addEventListener("open", () => {
+  ws.send(JSON.stringify({
+    type: "auth",
+    ticket,
+    subscribe: ["algos"],
+  }));
+});
+ws.addEventListener("message", (event) => {
+  const msg = JSON.parse(event.data);
+  if (msg.channel === "algos") {
+    console.log(msg.payload);
+  }
+});
+```
+
+### `algos` channel
+
+Streams HexTrade algorithm entries and exits in real time. It does **not** require a connected broker account and does **not** place any trades. Payloads do **not** include stop loss or take profit levels.
+
+Open trade (illustrative values):
+
+```json
+{
+  "channel": "algos",
+  "payload": {
+    "algoId": "EXAMPLE",
+    "at": "2026-12-30T14:30:00.000Z",
+    "open": {
+      "algoId": "EXAMPLE",
+      "ticker": "MNQ1!",
+      "direction": "long",
+      "action": "BUY",
+      "quantity": 1,
+      "price": 21000,
+      "entryTime": "2026-12-30T14:30:00.000Z",
+      "signalId": "..."
+    },
+    "round": null
+  }
+}
+```
+
+On a closed trade, `round` contains `id`, `algoId`, `ticker`, `action`, `direction`, `quantity`, `openprice`, `closeprice`, `entryTime`, `exitTime`, `points`, `durationHours`, and MAE/MFE fields.
+
+A closed round may be resent later with updated MAE/MFE. Dedupe by round `id`.
+
+## No outbound algorithm webhooks
+
+HexTrade does not send algorithm signals to a customer webhook URL.
+
+**Settings → Notifications → Discord Webhook** accepts Discord webhook URLs only (execution results and alerts). That is not a general-purpose signal webhook.
+
+## Limits and security
+
+| Limit | Value |
+| --- | --- |
+| API keys | One per user |
+| Stream ticket | 300 seconds |
+| WebSocket connections | 8 per user |
+| `POST /catalog/history` | Up to 100 algos |
+| `GET /algos/:algoRef/trades` | Up to 20,000 signals |
+
+<Warning>
+  Treat the key like a password. Never commit it or paste it in Discord. Rotate it if it leaks. Regenerating or revoking invalidates the previous key immediately.
+</Warning>

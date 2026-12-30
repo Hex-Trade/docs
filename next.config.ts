@@ -62,6 +62,8 @@ const nextConfig: NextConfig = {
       { source: "/other-features/discord", destination: "/discord", permanent: true },
       { source: "/other-features/economic-calendar", destination: "/calendar", permanent: true },
       { source: "/other-features/coming-soon", destination: "/", permanent: true },
+      { source: "/api-reference", destination: "/api-mcp", permanent: true },
+      { source: "/api-reference/:path*", destination: "/api-mcp", permanent: true },
       { source: "/portfolio/:path+", destination: "/portfolio", permanent: true },
       ...algorithmFamilies.map((family) => ({
         source: `/algorithms/${family}`,

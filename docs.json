@@ -86,6 +86,7 @@
         "pages": [
           "subscriptions",
           "settings",
+          "api-mcp",
           "other-features/discord"
         ]
       }
