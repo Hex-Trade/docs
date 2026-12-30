@@ -23,7 +23,7 @@ export async function generateMetadata({
     const page = getPageBySlug(doc.slug);
     return buildDocMetadata({
       title: doc.frontmatter.seoTitle ?? doc.frontmatter.title,
-      description: doc.frontmatter.description,
+      description: doc.frontmatter.seoDescription ?? doc.frontmatter.description,
       path: page?.href ?? `/${path}`,
       keywords: doc.frontmatter.keywords,
     });

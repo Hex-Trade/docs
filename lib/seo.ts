@@ -18,12 +18,15 @@ export function buildDocMetadata({
   keywords?: string[];
 }): Metadata {
   const url = absoluteUrl(path);
+  const pageTitle = title
+    .replace(/\s*[|·]\s*HexTrade(?: Docs)?\s*$/i, "")
+    .trim();
   const desc =
     description ||
     "Official Hextrade documentation for algorithmic trading and TradingView webhook automation.";
 
   return {
-    title,
+    title: pageTitle,
     description: desc,
     keywords,
     alternates: { canonical: url },
@@ -39,7 +42,7 @@ export function buildDocMetadata({
       },
     },
     openGraph: {
-      title,
+      title: pageTitle,
       description: desc,
       url,
       siteName: site.name,
@@ -48,7 +51,7 @@ export function buildDocMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: pageTitle,
       description: desc,
       creator: "@hextradeio",
     },
